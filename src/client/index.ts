@@ -25,7 +25,7 @@ export const name = 'dsh-notify-ding'
  *
  * ctx.jobs 不在其中：组合里可能没有 job-controller，缺了它只是通知里少一行后台任务，不该让整个插件不加载，所以按可选服务读取。
  */
-export const inject = ['uiSession', 'sessions']
+export const inject = ['uiSession', 'uiSession.sessionStatus', 'sessions']
 
 /** 两次响铃之间的最小间隔，窗口内的合并成一次。 */
 const MIN_INTERVAL_MS = 800
