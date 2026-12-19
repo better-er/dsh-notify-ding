@@ -29,7 +29,8 @@
     },
     "./client": "./lib/client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "lib/index.js",
@@ -37,7 +38,8 @@
     "lib/index.d.ts",
     "cordis.patch.yml",
     "README.md",
-    "docs/"
+    "docs/",
+    "icon.svg"
   ],
   "license": "MIT",
   "engines": {
