@@ -2,6 +2,7 @@
   "name": "dsh-notify-ding",
   "version": "0.1.8",
   "description": "「DSH·通知叮咚」：在 DSH 等待回复或一轮对话跑完时弹出系统通知。标准可安装的 dsh 客户端插件。",
+  "homepage": "https://space.bilibili.com/497200545",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -13,7 +14,10 @@
     "type": "git",
     "url": "git+https://github.com/better-er/dsh-notify-ding.git"
   },
-  "author": "betterer",
+  "author": {
+    "name": "better-er",
+    "url": "https://github.com/better-er"
+  },
   "packageManager": "pnpm@10.28.2",
   "type": "module",
   "main": "lib/index.js",
