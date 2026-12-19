@@ -1,6 +1,6 @@
 {
   "name": "dsh-notify-ding",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "「DSH·通知叮咚」：在 DSH 等待回复或一轮对话跑完时弹出系统通知。标准可安装的 dsh 客户端插件。",
   "homepage": "https://space.bilibili.com/497200545",
   "keywords": [
@@ -29,7 +29,8 @@
     },
     "./client": "./lib/client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "lib/index.js",
@@ -37,7 +38,8 @@
     "lib/index.d.ts",
     "cordis.patch.yml",
     "README.md",
-    "docs/"
+    "docs/",
+    "icon.svg"
   ],
   "license": "MIT",
   "engines": {
