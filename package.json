@@ -1,6 +1,6 @@
 {
   "name": "dsh-notify-ding",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "「DSH·通知叮咚」：在 DSH 等待回复或一轮对话跑完时弹出系统通知。标准可安装的 dsh 客户端插件。",
   "homepage": "https://space.bilibili.com/497200545",
   "keywords": [
@@ -64,13 +64,13 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": "^0.3.0-rc.1",
-    "@deepseek-ai/dsh-api-job-controller": "^0.3.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-session": "^0.3.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-session-status": "^0.3.0-rc.1"
+    "@deepseek-ai/dsh": "^0.4.0-rc.1",
+    "@deepseek-ai/dsh-api-job-controller": "^0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-session": "^0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-session-status": "^0.4.0-rc.1"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "^4.2.0",
+    "@deepseek-ai/cordis": "^4.3.0",
     "@types/node": "^22.20.1",
     "tsdown": "^0.23.0",
     "typescript": "^5.9.3"
